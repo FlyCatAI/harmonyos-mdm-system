@@ -1,0 +1,13 @@
+{
+  "name": "harmonyos-mdm-client",
+  "version": "1.0.0",
+  "description": "HarmonyOS MDM Client",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@ohos/axios": "^2.2.0",
+    "@ohos/crypto-js": "^2.0.0"
+  },
+  "devDependencies": {}
+}
